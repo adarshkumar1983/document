@@ -15,7 +15,7 @@ services:
       dockerfile: Dockerfile
     container_name: server
     ports:
-      - "5000:5000"
+      - "5004:5000"
     environment:
       MONGO_URI: mongodb://mongodb:27017/collaborative_editor
       JWT_SECRET: your_jwt_secret_key

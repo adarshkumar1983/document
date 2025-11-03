@@ -1,7 +1,7 @@
 const Document = require('../models/Document');
 
 module.exports = (io) => {
-    const usersInDocument = {}; // { documentId: { userId: username, ... }, ... }
+
 
     io.on('connection', (socket) => {
         console.log(`User connected: ${socket.id}`);
